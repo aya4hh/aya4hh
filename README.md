@@ -1,6 +1,5 @@
 # Hi, I'm Alliah 👋
 
-![Profile views](https://komarev.com/ghpvc/?username=aya4hh&color=blue&style=flat-square&label=Profile+views)
 
 I'm a student developer who enjoys building practical projects, from helpful desktop tools to web apps that solve real problems. I'm always learning, always experimenting, and always looking for the next thing to build.
 
@@ -41,14 +40,6 @@ I'm a student developer who enjoys building practical projects, from helpful des
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=aya4hh&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aya4hh&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
----
 
 ## 📫 Let's Connect
 
